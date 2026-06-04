@@ -1,0 +1,119 @@
+<div class="task-wrapper">
+
+<div class="task-card">
+
+<h1>
+
+{{editing ? 'Edit Task' : 'Create New Task'}}
+
+</h1>
+
+<p class="subtitle">
+
+Manage your work efficiently
+
+</p>
+
+<div class="input-group">
+
+<label>
+
+Task Name
+
+</label>
+
+<input
+
+placeholder="Enter task name"
+
+[(ngModel)]="task.name"
+
+>
+
+</div>
+
+<div class="input-group">
+
+<label>
+
+Description
+
+</label>
+
+<textarea
+
+rows="4"
+
+placeholder="Task description"
+
+[(ngModel)]="task.description"
+
+>
+
+</textarea>
+
+</div>
+
+<div class="input-group">
+
+<label>
+
+Due Date
+
+</label>
+
+<input
+
+type="date"
+
+[(ngModel)]="task.dueDate"
+
+>
+
+</div>
+
+<div class="input-group">
+
+<label>
+
+Status
+
+</label>
+
+<select
+
+[(ngModel)]="task.status"
+
+>
+
+<option>
+
+Pending
+
+</option>
+
+<option>
+
+Completed
+
+</option>
+
+</select>
+
+</div>
+
+<button
+
+(click)="saveTask()"
+
+class="save-btn"
+
+>
+
+Save Task
+
+</button>
+
+</div>
+
+</div>

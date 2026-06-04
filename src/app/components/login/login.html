@@ -1,0 +1,33 @@
+<div class="login-container">
+
+<h2>Login</h2>
+
+<form #loginForm="ngForm">
+
+<input
+type="text"
+placeholder="Username"
+name="username"
+[(ngModel)]="username"
+required
+>
+
+<input
+type="password"
+placeholder="Password"
+name="password"
+[(ngModel)]="password"
+required
+>
+
+<button
+(click)="login()"
+[disabled]="loginForm.invalid">
+
+Login
+
+</button>
+
+</form>
+
+</div>
